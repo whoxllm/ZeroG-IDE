@@ -44,8 +44,6 @@ antigravity/
 ├── js/
 │   ├── workspace.js      # sample project tree + file contents + icon mapping
 │   └── app.js            # DOM builder + interactions
-├── assets/
-│   └── seti.woff         # file icons, taken from vscode's theme-seti extension
 └── serve.py
 ```
 
@@ -61,8 +59,9 @@ antigravity/
 
 ## Using vscode source
 
-- File icons come from the real `extensions/theme-seti/icons/seti.woff` shipped
-  in this repository.
+- File icons use the real `seti.woff` from vscode's `theme-seti` extension,
+  inlined into `workbench.css` as a base64 data-URI so the prototype stays fully
+  self-contained (no binary assets).
 - Product icons use the same codicon set VS Code ships
   (`src/vs/base/browser/ui/codicons`).
 - The palette matches VS Code's default dark theme values as reskinned by

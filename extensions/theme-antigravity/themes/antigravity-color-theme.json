@@ -1,0 +1,67 @@
+{
+	"$schema": "vscode://schemas/color-theme",
+	"name": "Antigravity Dark",
+	"include": "./base_dark_modern.json",
+	"colors": {
+		// Editor surface — Antigravity uses the classic #1e1e1e stage
+		"editor.background": "#1e1e1e",
+		"editorGroupHeader.tabsBackground": "#181818",
+		"editorGroupHeader.tabsBorder": "#2b2b2b",
+		"editorGroup.border": "#2b2b2b",
+
+		// Chrome — flat #181818 across title bar, activity bar, side bar, panel, status bar
+		"activityBar.background": "#181818",
+		"activityBar.border": "#2b2b2b",
+		"activityBar.foreground": "#ffffff",
+		"activityBar.inactiveForeground": "#858585",
+		"activityBar.activeBorder": "#00000000",
+		"activityBar.activeBackground": "#333333",
+		"activityBarBadge.background": "#007acc",
+		"activityBarBadge.foreground": "#ffffff",
+		"sideBar.background": "#181818",
+		"sideBar.border": "#2b2b2b",
+		"sideBarSectionHeader.background": "#181818",
+		"titleBar.activeBackground": "#181818",
+		"titleBar.inactiveBackground": "#181818",
+		"titleBar.activeForeground": "#cccccc",
+		"titleBar.border": "#2b2b2b",
+		"panel.background": "#181818",
+		"panel.border": "#2b2b2b",
+		"panelTitle.activeBorder": "#ffffff",
+		"panelTitle.activeForeground": "#ffffff",
+		"statusBar.background": "#181818",
+		"statusBar.border": "#2b2b2b",
+		"statusBar.foreground": "#cccccc",
+		"statusBar.noFolderBackground": "#181818",
+		"statusBarItem.remoteBackground": "#007acc",
+		"statusBarItem.remoteForeground": "#ffffff",
+
+		// Tabs — active tab flows into the editor with a blue top border
+		"tab.activeBackground": "#1e1e1e",
+		"tab.activeForeground": "#ffffff",
+		"tab.inactiveBackground": "#181818",
+		"tab.inactiveForeground": "#969696",
+		"tab.border": "#2b2b2b",
+		"tab.activeBorderTop": "#3794ff",
+		"tab.activeBorder": "#00000000",
+
+		// Accents — Antigravity blue
+		"focusBorder": "#007acc",
+		"button.background": "#007fd4",
+		"button.hoverBackground": "#006eb5",
+		"progressBar.background": "#007acc",
+		"textLink.foreground": "#3794ff",
+		"textLink.activeForeground": "#3794ff",
+
+		// Selection / lists
+		"list.activeSelectionBackground": "#04395e",
+		"list.activeSelectionForeground": "#ffffff",
+		"list.inactiveSelectionBackground": "#37373d",
+		"list.hoverBackground": "#2a2d2e",
+
+		// Chat panel (the Antigravity agent surface)
+		"chat.editedFileForeground": "#d7ba7d",
+		"chat.slashCommandBackground": "#26477866",
+		"chat.slashCommandForeground": "#85b6ff"
+	}
+}

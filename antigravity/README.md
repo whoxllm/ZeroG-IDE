@@ -4,6 +4,19 @@ A self-contained interface that replicates the **Antigravity** (Google's VS Code
 fork) look & feel, built to match the [OpenGravity](https://github.com/ab-613/OpenGravity)
 reference recreation.
 
+> **Two deliverables live in this repo:**
+> 1. **This standalone prototype** (`antigravity/`) — a fast, dependency-light
+>    mockup of the look & feel that runs in any browser. Good for iterating on
+>    the design.
+> 2. **A real workbench integration** — an `Antigravity Dark` color theme
+>    (`extensions/theme-antigravity/`) and a real **Antigravity Chat** panel
+>    contributed to the auxiliary bar
+>    (`src/vs/workbench/contrib/antigravity/`). This is the "built directly on
+>    VS Code" path: the editor, terminal and file system are the real ones, and
+>    the chat panel is a genuine workbench view. Build/run VS Code
+>    (`npm i && npm run watch`, then launch) and pick *Antigravity Dark* +
+>    *Show Antigravity Chat* to see it.
+
 It reproduces the full workbench chrome — title bar, activity bar, explorer,
 editor tabs, a bottom terminal panel and the status bar — plus Antigravity's
 signature **agentic chat panel** on the right, with its thought-process
